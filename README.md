@@ -1,4 +1,4 @@
-# Hi, I'm Bo-Yuan Cheng 👋
+# Hi, I'm Bo-Yuan Cheng 🎶
 
 I'm an AI Research Intern at Inventec and a recent graduate of National
 Taiwan University, where I earned my bachelor's degree in Electrical
